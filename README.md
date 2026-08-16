@@ -20,6 +20,10 @@ CMUTIL is not supposed to be used separately.
 
 To use the component install [CMLIB] and call `FIND_PACKAGE(CMLIB COMPONENTS CMUTIL)`.
 
+## Tests
+
+For test go to the [test/] and read the attached [test/README.md].
+
 ## License
 
 Project is licensed under [MIT](LICENSE)
